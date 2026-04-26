@@ -1,0 +1,75 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="plateGrad" x1="190" y1="96" x2="820" y2="928" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.48" stop-color="#F4F9FF"/>
+      <stop offset="1" stop-color="#EAF3FF"/>
+    </linearGradient>
+
+    <linearGradient id="blueGrad" x1="248" y1="218" x2="780" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#72C4FF"/>
+      <stop offset="0.52" stop-color="#2E8BFF"/>
+      <stop offset="1" stop-color="#155DFF"/>
+    </linearGradient>
+
+    <linearGradient id="bubbleGrad" x1="286" y1="324" x2="668" y2="708" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#58B8FF"/>
+      <stop offset="1" stop-color="#236DFF"/>
+    </linearGradient>
+
+    <radialGradient id="shine" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(316 210) rotate(55) scale(520 380)">
+      <stop offset="0" stop-color="white" stop-opacity="0.92"/>
+      <stop offset="0.52" stop-color="white" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="plateShadow" x="44" y="50" width="936" height="948" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="30" stdDeviation="44" flood-color="#0D3A86" flood-opacity="0.18"/>
+      <feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#2B78FF" flood-opacity="0.10"/>
+    </filter>
+
+    <filter id="softBlueShadow" x="150" y="150" width="760" height="760" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#1F6BFF" flood-opacity="0.24"/>
+    </filter>
+
+    <filter id="innerGlow" x="84" y="84" width="856" height="856" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="0.5"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#plateShadow)">
+    <rect x="112" y="96" width="800" height="800" rx="192" fill="url(#plateGrad)"/>
+    <rect x="113.5" y="97.5" width="797" height="797" rx="190.5" stroke="white" stroke-width="3" opacity="0.9"/>
+    <rect x="128" y="112" width="768" height="768" rx="176" stroke="#B9D7FF" stroke-width="2" opacity="0.34" filter="url(#innerGlow)"/>
+    <path d="M166 206C166 150.8 210.8 106 266 106H742C491 130 272 262 154 476L166 206Z" fill="url(#shine)" opacity="0.95"/>
+  </g>
+
+  <g filter="url(#softBlueShadow)">
+    <g stroke="url(#blueGrad)" stroke-width="44" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M244 378V296C244 267.3 267.3 244 296 244H378"/>
+      <path d="M646 244H728C756.7 244 780 267.3 780 296V378"/>
+      <path d="M780 646V728C780 756.7 756.7 780 728 780H646"/>
+      <path d="M378 780H296C267.3 780 244 756.7 244 728V646"/>
+    </g>
+
+    <rect x="314" y="360" width="372" height="258" rx="78" fill="url(#bubbleGrad)"/>
+    <path d="M432 604L382 704L532 618L432 604Z" fill="url(#bubbleGrad)"/>
+
+    <rect x="404" y="446" width="178" height="28" rx="14" fill="white" opacity="0.92"/>
+    <rect x="404" y="506" width="126" height="28" rx="14" fill="white" opacity="0.72"/>
+
+    <circle cx="654" cy="610" r="124" fill="url(#blueGrad)"/>
+    <circle cx="654" cy="610" r="124" stroke="white" stroke-width="14" opacity="0.78"/>
+    <circle cx="654" cy="610" r="102" stroke="white" stroke-width="2" opacity="0.18"/>
+  </g>
+
+  <text
+    x="654"
+    y="650"
+    text-anchor="middle"
+    font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif"
+    font-size="100"
+    font-weight="800"
+    fill="white"
+    letter-spacing="-4">AI</text>
+</svg>

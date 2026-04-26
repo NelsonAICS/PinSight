@@ -1,0 +1,94 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Packages/
+
+# Xcode / Derived Data
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+
+# Local build and packaged app output
+dist/
+*.app/
+*.dSYM/
+*.xcarchive/
+*.ipa
+*.pkg
+*.icns
+*.iconset/
+
+# Logs and diagnostics
+*.log
+logs/
+crash-reports/
+*.crash
+*.ips
+*.trace
+
+# Environment variables, API keys, and secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p8
+*.p12
+*.cer
+*.mobileprovision
+secrets.*
+secret.*
+credentials.*
+api-keys.*
+apikeys.*
+*.local
+*.private
+.netrc
+
+# Local icon drafts. The checked-in icon source is app-icon.svg plus script/generate_app_icon.py.
+logo*.png
+
+# Local app state and privacy-sensitive data
+state.json
+Captures/
+capture-*.png
+capture-*.md
+PinSight Exports/
+Application Support/
+com.nelson.PinSight/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Python cache used by icon generation tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node dependencies and frontend prototype build output
+node_modules/
+figma_disigncode/**/node_modules/
+figma_disigncode/**/dist/
+figma_disigncode/**/.vite/
+figma_disigncode/**/.turbo/
+figma_disigncode/**/.next/
+figma_disigncode/**/.cache/
+
+# Codex / local agent workspace metadata
+.codex/
+.agents/
